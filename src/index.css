@@ -1,0 +1,101 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box; 
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#root .parent{
+background-color: #111;
+min-height: 100vh;
+width: 100%;
+display: flex;
+padding: 50px;
+gap: 50px;
+flex-wrap: wrap;
+}
+.card{
+  height: 350px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  background-color: #fff;
+  border: none;
+  border-radius: 20px;
+}
+.card .top img{
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.card .top{
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+.card .top button{
+  color: #bababa;
+  font-size: 13px; 
+background-color: transparent;
+padding: 3px 10px;
+display: flex;
+justify-content: center;
+gap: 5px;
+align-items: center;
+border-radius: 5px;
+border: #dadada solid 1px;
+}
+.middle h3{
+  font-size: 15px;
+}
+.middle span{
+  font-size: 10px;
+  color: #bababa;
+}
+.middle{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: center;
+  padding-left: 20px;
+}
+.middle h2{
+  font-size: 22px;
+  font-weight: 600;
+}
+.middle .tab{
+  display: flex;
+  gap: 5px;
+}
+.middle .tab h3{
+  padding: 3px 6px;
+  border-radius: 5px;
+  border: solid 1px #dadada;
+  background-color: #bababa;
+  font-size: 12px;
+}
+.bottom{
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+.bottom button{
+  padding: 5px 10px;
+  background-color: #111;
+  color: white;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.bottom h3{
+  font-size: 12px;
+  font-weight: 700;
+  padding-bottom: 5px;
+}
+.bottom h4{
+  font-size: 10px;
+  color: #bababa;
+}
